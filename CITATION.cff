@@ -1,0 +1,11 @@
+cff-version: 1.0.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Lin"
+  given-names: "Benjamin"
+  orcid: "https://orcid.org/0009-0005-4563-401X"
+title: "ReeflyticsAI_Paper_Supplementary_Materials"
+version: 1.0.0
+doi: 10.5281/zenodo.1234
+date-released: 2026-11-29
+url: "https://github.com/BenL0037/ReeflyticsAI_Paper_Supplementary_Materials"
