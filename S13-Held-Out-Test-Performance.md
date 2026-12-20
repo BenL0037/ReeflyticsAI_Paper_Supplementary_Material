@@ -1,4 +1,4 @@
-## YOLO26n Performance Metrics on Held-Out Test Set (Top-Down Acropora)
+## YOLO26n Performance Metrics on Top-Down Acropora cervicornis Held-out Test Set
 **Description**:  Per-fold, per-class, and overall performance metrics for the nano model variant on the held-out test set.
 
 ## Fold 0 
