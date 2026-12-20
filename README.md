@@ -15,7 +15,7 @@
 | [`S10-Metrics.py`](./S10-Metrics.py) | **Per-fold Metrics Calculation:** Computes performance metrics per fold of cross-validation to generate [`S13-YOLO26n-Model-Metrics-Per-Fold.md`](./S13-YOLO26n-Model-Metrics-Per-Fold.md) and [`S14-YOLO26m-Model-Metrics-Per-Fold.md`](./S14-YOLO26m-Model-Metrics-Per-Fold.md). |
 | [`S11-PyTorchtoONNX.py`](./S11-PyTorchtoONNX.py) | **YOLO Export to ONNX:** Exports a trained YOLO model to the ONNX format.|
 | [`S12-Bootstrap-Iteration-Results.csv`](./S12-Bootstrap-Iteration-Results.csv)  | **Out of Sample Bootstrapping Analysis:** Per-iteration out-of-sample bootstrapping results used to construct the confidence intervals reported in the paper. |
-| [`S14-YOLO26m-Model-Metrics-Per-Fold.md`](./S14-YOLO26m-Model-Metrics-Per-Fold.md)  | **YOLO26m Evaluation via Ultralytics:** Per-fold, per-class, and overall performance metrics for the medium model variant. |
 | [`S13-YOLO26n-Model-Metrics-Per-Fold.md`](./S13-YOLO26n-Model-Metrics-Per-Fold.md)  | **YOLO26n Evaluation via Ultralytics:** Per-fold, per-class, and overall performance metrics for the nano model variant. **Fold 3** is displayed as **Table 7**|
+| [`S14-YOLO26m-Model-Metrics-Per-Fold.md`](./S14-YOLO26m-Model-Metrics-Per-Fold.md)  | **YOLO26m Evaluation via Ultralytics:** Per-fold, per-class, and overall performance metrics for the medium model variant. |
 | [`S15-ReeflyticsAILatency.md`](./S15-ReeflyticsAILatency.md) | **Deployment Latency Benchmarks:** Measures YOLO26 inference latency and total backend processing time relative to input image resolution. These calculated values were summarized as **Table 8**|
 
