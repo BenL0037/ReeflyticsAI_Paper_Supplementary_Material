@@ -1,3 +1,4 @@
+#Description: Performs evaluation on a held-out test set and calculates model performance for all 4 folds of cross-validation.
 import numpy as np
 import torch
 from pathlib import Path
