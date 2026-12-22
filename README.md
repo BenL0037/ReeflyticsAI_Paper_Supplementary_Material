@@ -19,5 +19,5 @@
 | [`S14-YOLO26n-Model-Metrics-Per-Fold.md`](./S14-YOLO26n-Model-Metrics-Per-Fold.md)  | **YOLO26n Evaluation via Ultralytics:** Per-fold, per-class, and overall performance metrics for the nano model variant. **Fold 3** is displayed as **Table 8**.|
 | [`S15-Held-Out-Test-Performance.md`](./S15-Held-Out-Test-Performance.md)  | **Held-Out Test Set Performance:** Per-fold, per-class, and overall performance metrics for all four trained YOLO26n cross-validation models on the held-out test set. **Fold 3** is displayed as **Table 9**.|
 | [`S16-YOLO26m-Model-Metrics-Per-Fold.md`](./S16-YOLO26m-Model-Metrics-Per-Fold.md)  | **YOLO26m Evaluation via Ultralytics:** Per-fold, per-class, and overall performance metrics for the medium model variant. |
-| [`S17-ReeflyticsAILatency.md`](./S17-ReeflyticsAILatency.md) | **Deployment Latency Benchmarks:** Measures YOLO26 inference latency and total backend processing time relative to input image resolution. These calculated values were summarized as **Table 10**|
+| [`S17-ReeflyticsAILatency.md`](./S17-ReeflyticsAILatency.md) | **Deployment Latency Benchmarks:** Measures YOLO26 inference latency and total backend processing time relative to input image resolution. These calculated values were summarized as **Table 10**.|
 
