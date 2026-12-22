@@ -1,7 +1,7 @@
 # ReeflyticsAI Training Dataset Information
 **Description**: Source-level breakdown including source link, source publisher, publishing date, reef location, pre/post-augmented frame counts, total bleached vs. healthy coral instances, and source name.
 Source names given in this file are referenced in [`4FoldCrossValidation.md`](./4FoldCrossValidation.md), [`CrossValidation.py`](./CrossValidation.py), and [`GetPredictions.py`](./GetPredictions.py).
-Data in this file was used to build the dataset summary presented in [`TrainingDataSourceSummary.md`](./TrainingDataSourceSummary.md) <br>
+ <br>
 
 ## Bleached Coral Online Video Sources
 | Media Source URL | Source Publisher | Source Publication Date | Reef Location | Pre-augmented video frames contributed | Post-augmented video frames contributed | Total Bleached Instances Contributed | Total Healthy Instances Contributed | Source Name |
