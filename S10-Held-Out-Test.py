@@ -117,9 +117,9 @@ def calculate_metrics(prepared_records):
 
             "precision": float(precision_per_class[i]),
             "recall": float(recall_per_class[i]),
-            "f1": float(f1_per_class[i]),
             "AP50": float(ap[i, 0]),
-            "AP50-95": float(np.mean(ap[i]))
+            "AP50-95": float(np.mean(ap[i])),
+            "f1": float(f1_per_class[i])
 
         })
 
@@ -140,7 +140,7 @@ def calculate_metrics(prepared_records):
 
 def print_metrics(metrics):
 
-    class_names = {0: "Bleached Coral",1: "Healthy Coral"}
+    class_names = {0: "Bleached Coral", 1: "Healthy Coral"}
     print("Class Metrics:")
 
     for cls in REPORT_CLASSES:
@@ -149,9 +149,9 @@ def print_metrics(metrics):
         print(
             f"Precision: {class_metrics['precision']:.3f} | "
             f"Recall: {class_metrics['recall']:.3f} | "
+            f"F1 Score: {class_metrics['f1']:.3f} | "
             f"mAP50: {class_metrics['AP50']:.3f} | "
             f"mAP50-95: {class_metrics['AP50-95']:.3f} | "
-            f"F1 Score: {class_metrics['f1']:.3f} | "
             f"Instances: {class_metrics['instances']}"
         )
 
